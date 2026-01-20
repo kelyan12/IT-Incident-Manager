@@ -1,0 +1,128 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex; /* Pour sidebar + content */
+    min-height: 100vh;
+}
+
+/* SIDEBAR / MENU */
+#user-menu {
+    width: 220px;
+    background-color: #4c0c62;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+    position: fixed; /* toujours visible */
+    top: 0;
+    left: 0;
+    bottom: 0;
+}
+
+#user-menu h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#user-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#user-menu li {
+    padding: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#user-menu li:hover {
+    background-color: #6a1b9a;
+}
+
+/* CONTENU PRINCIPAL */
+#main-content {
+    margin-left: 240px; /* espace pour le menu */
+    padding: 20px;
+    flex: 1;
+    background-color: #acafb1;
+}
+
+/* FORMULAIRE INCIDENT */
+form label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #005a9c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00457a;
+}
+
+/* LISTE INCIDENTS */
+#incident-list {
+    list-style: none;
+    padding: 0;
+}
+
+.incident {
+    border-left: 5px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #fafafa;
+}
+
+.priority-Basse {
+    border-color: #2ecc71;
+}
+
+.priority-Moyenne {
+    border-color: #f1c40f;
+}
+
+.priority-Haute {
+    border-color: #e74c3c;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    #user-menu {
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    #main-content {
+        margin-left: 0;
+    }
+}
