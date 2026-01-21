@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Security Dashboard</title>
+  <link rel="stylesheet" href="/frontend/css/dashboardCSS.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h1 class="logo">IncidentFlow<br></h1>
+
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Incident Details</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="header">
+      <div>
+        <h1>Security Dashboard</h1>
+        <p>Real-time incident monitoring and response</p>
+      </div>
+    </header>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="card">
+        <h4>Total Incidents</h4>
+        <span class="number">?</span>
+        <p>All time incidents</p>
+      </div>
+
+      <div class="card">
+        <h4>Open</h4>
+        <span class="number">?</span>
+        <p>Awaiting response</p>
+      </div>
+
+      <div class="card">
+        <h4>In Progress</h4>
+        <span class="number">?</span>
+        <p>Being investigated</p>
+      </div>
+
+      <div class="card">
+        <h4>Resolved</h4>
+        <span class="number">?</span>
+        <p>Successfully resolved</p>
+      </div>
+    </section>
+
+    <!-- ALERT SUMMARY -->
+    <section class="panel">
+      <h3>Alert Summary</h3>
+      <p class="subtitle">Current threat levels and incident priorities</p>
+
+      <div class="alerts">
+        <div class="alert critical">🔴 Critical Alerts <span>?</span></div>
+        <div class="alert high">🟠 High Priority <span>?</span></div>
+        <div class="alert medium">🟡 Medium Priority <span>?</span></div>
+        <div class="alert low">🟢 Low Priority <span>?</span></div>
+      </div>
+    </section>
+
+    <!-- QUICK ACTIONS -->
+    <section class="panel">
+      <h3>Quick Actions</h3>
+
+      <div class="actions">
+        <button class="action dark">🔍 Detect Incident</button>
+        <button class="action light">📄 Generate Report</button>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

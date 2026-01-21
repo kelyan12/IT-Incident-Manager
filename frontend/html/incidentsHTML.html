@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>IncidentFlow – Incident Details</title>
+    <!-- Dashboard CSS (layout commun : sidebar, grid, etc.) -->
+    <link rel="stylesheet" href="../css/dashboardCSS.css">
+    <!-- Incidents CSS (form, badges, panels spécifiques aux incidents) -->
+    <link rel="stylesheet" href="../css/incidentsCSS.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h1 class="logo">
+      IncidentFlow
+    </h1>
+
+    <nav>
+      <a>Dashboard</a>
+      <a class="active">Incident Details</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main incident-layout">
+
+    <!-- LEFT CONTENT -->
+    <section class="incident-main">
+
+      <!-- HEADER -->
+      <header class="header">
+        <div>
+          <h1>Incident Details</h1>
+          <p>Detailed incident analysis and response actions</p>
+        </div>
+
+        <button class="action light" onclick="showCreate()">
+          ➕ Create Incident
+        </button>
+      </header>
+
+      <!-- INCIDENT DETAILS -->
+      <div id="incident-details" class="panel">
+
+        </div>
+
+      <!-- CREATE INCIDENT -->
+      <div id="incident-create" class="panel hidden">
+
+        <h3>Create Incident</h3>
+        <p class="subtitle">Fill in the information to declare a new incident</p>
+
+        <form class="incident-form">
+
+          <div class="form-group">
+            <label>Title</label>
+            <input type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label>Description</label>
+            <textarea required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Priority</label>
+            <select>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+              <option>Critical</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="action danger">🚨 Submit</button>
+            <button type="button" class="action light" onclick="showDetails()">Cancel</button>
+          </div>
+
+        </form>
+      </div>
+
+    </section>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="incident-list-panel">
+
+      <h3>All Incidents</h3>
+    </aside>
+
+  </main>
+</div>
+
+<script src="/frontend/js/script.js"></script>
+</body>
+</html>

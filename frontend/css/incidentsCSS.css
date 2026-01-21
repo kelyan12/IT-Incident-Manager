@@ -1,0 +1,80 @@
+/* LAYOUT */
+.incident-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.incident-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.incident-list-panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+  height: fit-content;
+}
+
+/* INCIDENT CARDS */
+.incident-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.incident-card.active,
+.incident-card:hover {
+  background: #f1f5f9;
+}
+
+/* BADGES */
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.open { background: #fee2e2; color: #dc2626; }
+.critical { background: #fee2e2; color: #dc2626; }
+.high { background: #ffedd5; color: #ea580c; }
+.medium { background: #fef3c7; color: #ca8a04; }
+
+/* INCIDENT DETAILS */
+.incident-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.incident-meta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.response-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* FORM */
+.form-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+/* UTILS */
+.hidden {
+  display: none;
+}
